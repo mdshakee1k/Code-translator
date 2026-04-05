@@ -1,0 +1,125 @@
+/* Output Panel Styles */
+.output-full-height {
+  height: 100%;
+  display: flex;
+}
+
+.output-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  height: 100%;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.output-cards-row {
+  display: flex;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+.info-card {
+  flex: 1;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 15px;
+  text-align: center;
+}
+
+.info-card-label {
+  color: #888;
+  font-size: 12px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.info-card-value {
+  color: #4a7c59;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: "Courier New", monospace;
+  word-break: break-all;
+}
+
+.output-explanation {
+  color: #d4d4d4;
+  line-height: 1.6;
+  font-size: 13px;
+  padding: 0;
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.output-flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  height: 100%;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.output-editor-area {
+  flex: 1;
+  min-height: 0;
+  border: 1px solid #333;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.output-suggestions {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 12px;
+  flex: 0 0 auto;
+  overflow-y: auto;
+  max-height: 200px;
+}
+
+.output-suggestions-label {
+  color: #888;
+  font-size: 12px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.output-suggestions p {
+  color: #d4d4d4;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #aaa;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px;
+  background: #1e1e1e;
+}
+
+.empty-state p {
+  margin: 0;
+}
+
+.empty-state span {
+  color: #888;
+  font-weight: bold;
+}
